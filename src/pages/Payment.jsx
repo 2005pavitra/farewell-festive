@@ -20,7 +20,7 @@ const Payment = () => {
 
   const handleDone = () => {
     // Open Google Form in a new tab
-    window.open('https://docs.google.com/forms/d/e/1FAIpQLScr9gzx5UyNoENOHz4FjmK-7c4HylI1ECej_i_AKth5whvZPQ/viewform?usp=publish-editor', '_blank');
+    window.open('https://docs.google.com/forms/d/e/1FAIpQLSd_gTmVqvwIe-QYqKkU5Fy_hAOgdrp-dlTziYracQT-aQTu4A/viewform?usp=publish-editor', '_blank');
     
     // Navigate to confirmation page in the current tab
     navigate('/confirmation');

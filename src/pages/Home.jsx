@@ -65,8 +65,7 @@ const Home = () => {
                 </div>
                 <div>
                   <h3 className="text-white font-semibold text-lg">Date & Time</h3>
-                  <p className="text-gray-300">8th May, 2026 (Tentative ±1-2 days)</p>
-                  <p className="text-gray-400 text-sm mt-1">Evening Event</p>
+                  <p className="text-gray-300">Details soon</p>
                 </div>
               </div>
               
@@ -78,8 +77,7 @@ const Home = () => {
                 </div>
                 <div>
                   <h3 className="text-white font-semibold text-lg">Venue</h3>
-                  <p className="text-gray-300">RK Regency, Main Rd, Sawan Nagar</p>
-                  <p className="text-gray-400 text-sm mt-1">Halalpura, Lalghati, Bhopal</p>
+                  <p className="text-gray-300">Details soon</p>
                 </div>
               </div>
             </div>
