@@ -71,7 +71,7 @@ const Confirmation = () => {
           </motion.h1>
           
           <motion.p variants={itemVariants} className="text-gray-300 text-lg mb-8">
-            See you at RK Regency on <span className="text-gold-500 font-semibold">8th May</span> 💛
+            See you there! <span className="text-gold-500 font-semibold">Details soon</span> 💛
           </motion.p>
 
           <motion.div variants={itemVariants}>
