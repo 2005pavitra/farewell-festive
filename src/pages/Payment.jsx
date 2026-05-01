@@ -69,14 +69,14 @@ const Payment = () => {
               <div className="text-center mb-8">
                 <p className="text-gray-400 text-sm mb-1">Amount to Pay</p>
                 <div className="text-4xl font-bold text-white font-playfair tracking-wider">
-                  <span className="text-gold-500">₹</span>700
+                  <span className="text-gold-500">₹</span>800
                 </div>
               </div>
 
               <div className="w-full space-y-4">
                 {[
                   "Scan the QR Code",
-                  "Pay ₹700",
+                  "Pay ₹800",
                   "Save your payment screenshot",
                   "Click 'Done' below to fill details"
                 ].map((step, idx) => (
